@@ -51,7 +51,7 @@ android {
             //Driver library file name (must exist under src/main/jniLibs/<abi>/)
             manifestPlaceholders["driverLib"] = "libvulkan_panfrost.so"
             //The GPU family the driver targets: adreno / mali / any
-            manifestPlaceholders["driverGpu"] = "mali"
+            manifestPlaceholders["driverGpu"] = "any"
         }
     }
     compileOptions {
